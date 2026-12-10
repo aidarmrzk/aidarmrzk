@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Aidar 👋
 
-<!--
-**aidarmrzk/aidarmrzk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fullstack developer building web products end to end: Vue/Nuxt, React/Next, Node.js,
+PostgreSQL and AI/RAG. 4 years of commercial experience, remote-first.
+Open to full-time remote roles and product collaborations.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Chativa** — AI sales automation SaaS: Instagram → Telegram sales with payments,
+  AI agents for website, Telegram, Instagram and marketplaces.
+  [Case](https://aidarmrzk.ru/cases/chativa)
+- **Aidanisman** — partner AI product for the Turkish market: RAG assistant in
+  WhatsApp / Telegram / Instagram, lead capture, Google Calendar booking.
+  [Live](https://aidanisman.tr)
+- **AI Nutri** — AI interpretation of lab tests. [Live](https://ai-nutri.ru)
+
+## Stack
+
+**Frontend:** Vue 3, Nuxt, React, Next.js, TypeScript, Pinia, Tailwind, shadcn/ui  
+**Backend:** Node.js, H3/Nitro, PostgreSQL, Drizzle, Prisma, Redis, REST API  
+**AI:** OpenAI, RAG, Qdrant, AI agents  
+**Infra:** Docker, Nginx, CI/CD (GitHub Actions), Sentry, Cloudflare
+
+## Selected repositories
+
+- [front-bazis](https://github.com/aidarmrzk/front-bazis) — Nuxt 4 + TypeScript notes app with Pinia and draft recovery
+- [amaya-service](https://github.com/aidarmrzk/amaya-service) — Nuxt 4 mobile paywall with Appwrite and demo purchases
+- [neowise-candidate-triage](https://github.com/aidarmrzk/neowise-candidate-triage) — AI triage with manual-review fallback and regression tests
+- [internet-speed-cli](https://github.com/aidarmrzk/internet-speed-cli) — Node.js CLI for measuring HTTP download speed
+
+## Links
+
+- Portfolio: [aidarmrzk.ru](https://aidarmrzk.ru)
+- Telegram: [@aidarmrzk](https://t.me/aidarmrzk)
+- Email: [525aidar252@gmail.com](mailto:525aidar252@gmail.com)
