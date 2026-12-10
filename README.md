@@ -8,11 +8,24 @@ Open to full-time remote roles and product collaborations.
 
 - **Chativa** — AI sales automation SaaS: Instagram → Telegram sales with payments,
   AI agents for website, Telegram, Instagram and marketplaces.
-  [Case](https://aidarmrzk.ru/cases/chativa)
+  [Case study](https://github.com/aidarmrzk/case-studies/tree/main/chativa) · [Live](https://chativa.ru/)
 - **Aidanisman** — partner AI product for the Turkish market: RAG assistant in
   WhatsApp / Telegram / Instagram, lead capture, Google Calendar booking.
-  [Live](https://aidanisman.tr)
-- **AI Nutri** — AI interpretation of lab tests. [Live](https://ai-nutri.ru)
+  [Case study](https://github.com/aidarmrzk/case-studies/tree/main/aidanisman) · [Live](https://aidanisman.tr)
+- **AI Nutri** — AI interpretation of lab tests.
+  [Case study](https://github.com/aidarmrzk/case-studies/tree/main/ai-nutri) · [Live](https://ai-nutri.ru)
+
+## Case studies
+
+Commercial code is private. Architecture, screenshots and engineering decisions are public:
+
+- [Chativa](https://github.com/aidarmrzk/case-studies/tree/main/chativa) — AI sales SaaS
+- [Aidanisman](https://github.com/aidarmrzk/case-studies/tree/main/aidanisman) — AI assistant for SMBs
+- [AI Nutri](https://github.com/aidarmrzk/case-studies/tree/main/ai-nutri) — AI lab-test interpretation
+- [Wellkauf](https://github.com/aidarmrzk/case-studies/tree/main/wellkauf) — international e-commerce
+- [PSystems](https://github.com/aidarmrzk/case-studies/tree/main/psystems) — B2B platform
+
+→ [All case studies](https://github.com/aidarmrzk/case-studies)
 
 ## Stack
 
@@ -21,12 +34,11 @@ Open to full-time remote roles and product collaborations.
 **AI:** OpenAI, RAG, Qdrant, AI agents  
 **Infra:** Docker, Nginx, CI/CD (GitHub Actions), Sentry, Cloudflare
 
-## Selected repositories
+## Code samples
 
-- [front-bazis](https://github.com/aidarmrzk/front-bazis) — Nuxt 4 + TypeScript notes app with Pinia and draft recovery
-- [amaya-service](https://github.com/aidarmrzk/amaya-service) — Nuxt 4 mobile paywall with Appwrite and demo purchases
-- [neowise-candidate-triage](https://github.com/aidarmrzk/neowise-candidate-triage) — AI triage with manual-review fallback and regression tests
-- [internet-speed-cli](https://github.com/aidarmrzk/internet-speed-cli) — Node.js CLI for measuring HTTP download speed
+- [Stripe webhook idempotency](https://github.com/aidarmrzk/case-studies/blob/main/samples/stripe-webhook-idempotency.ts)
+- [RAG pipeline](https://github.com/aidarmrzk/case-studies/blob/main/samples/rag-pipeline.ts)
+- [Multi-tenant access](https://github.com/aidarmrzk/case-studies/blob/main/samples/tenant-access.ts)
 
 ## Links
 
